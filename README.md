@@ -2,8 +2,6 @@
 
 A comprehensive repository documenting my journey through Python programming, from fundamentals to advanced data science concepts.
 
-<a href="https://wakatime.com/badge/github/TeslimAdeyanju/1-Mainclass-Python-Language"><img src="https://wakatime.com/badge/github/TeslimAdeyanju/1-Mainclass-Python-Language.svg" alt="wakatime"></a>
-
 ## Table of Contents
 
 - [Overview](#overview)
@@ -20,7 +18,7 @@ This repository serves as a complete documentation of my Python learning experie
 
 ## Repository Structure
 
-### 1. DataCamp Course Materials (`1-python-Datacamp/`)
+### 1. DataCamp Course Materials (`python_datacamp_tutorial_note/`)
 Complete coursework and projects from DataCamp's Python track:
 
 - ** Data Science Projects**
@@ -39,7 +37,7 @@ Complete coursework and projects from DataCamp's Python track:
   - Categorical Data Analysis
   - Data Importing Techniques
 
-### 2. Core Python Concepts (`2-Python-Main-language/`)
+### 2. Core Python Concepts (`python_main_language/`)
 Fundamental Python programming concepts organized by topic:
 
 - **🔧 Basic Concepts**
@@ -54,21 +52,21 @@ Fundamental Python programming concepts organized by topic:
   - Modules and Packages
   - Exception Handling and Error Management
 
-### 3. Scientific Computing (`3-Python-NumPy/` & `4-Python-Pandas/`)
+### 3. Scientific Computing (`python_numpy_modules/` & `python_pandas_data_analysis/`)
 - **NumPy**: Array creation, manipulation, and mathematical operations
 - **Pandas**: Complete data manipulation and analysis toolkit
   - Data cleaning and preprocessing
   - Data analysis cookbook
   - API reference and best practices
 
-### 4. Personal Projects (`5-Python-Projects/`)
+### 4. Personal Projects (`python_exercise_projects/`)
 Hands-on projects demonstrating practical application of learned concepts:
 - Object-oriented programming implementations
 - Machine learning experiments with OpenML
 - Custom class definitions
 - Data analysis projects
 
-### 5. Data Visualization (`6-Python-Visualisation/`)
+### 5. Data Visualization (`python_visualisation_modules/`)
 - Relational charts and plotting
 - Categorical data visualization
 - Statistical plotting techniques
@@ -135,13 +133,13 @@ seaborn
 ### Installation
 1. Clone the repository:
 ```bash
-git clone https://github.com/TeslimAdeyanju/1-Mainclass-Python-Language.git
-cd 1-Mainclass-Python-Language
+git clone https://github.com/UthmanAdeyanju/studybook-python-for-finance-and-data-science.git
+cd studybook-python-for-finance-and-data-science
 ```
 
 2. Install required packages:
 ```bash
-pip install pandas numpy matplotlib seaborn jupyter
+pip install -r requirements.txt
 ```
 
 3. Launch Jupyter Notebook:
@@ -151,9 +149,9 @@ jupyter notebook
 
 ### Usage
 - Browse through the organized folders based on your learning needs
-- Start with `2-Python-Main-language/` for fundamentals
-- Progress to `1-python-Datacamp/` for structured learning
-- Explore `5-Python-Projects/` for practical applications
+- Start with `python_main_language/` for fundamentals
+- Progress to `python_datacamp_tutorial_note/` for structured learning
+- Explore `python_exercise_projects/` for practical applications
 
 ## Progress Tracking
 
@@ -169,8 +167,6 @@ jupyter notebook
 ## Notes
 
 This repository represents an ongoing learning journey. Each folder contains detailed notes, code examples, and practical exercises. The structure is designed to facilitate both sequential learning and quick reference lookup.
-
-**Time Investment**: Tracked via WakaTime badge above
 
 ---
 
