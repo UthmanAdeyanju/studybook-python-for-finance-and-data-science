@@ -23,16 +23,17 @@ The VS Code settings configure conda as the default Python environment manager (
 
 ## Repository Structure
 
-Modules are numbered to reflect the intended learning sequence:
+Modules:
 
 | Directory | Content |
 |---|---|
-| `1_python_datacamp_tutorial_note/` | DataCamp course notes (chapters 1–12), each subfolder maps to one course |
-| `2_python_main_language/` | Core Python: introduction → data structures → control flow → functions → OOP → modules → exceptions → file handling |
-| `3_python_numpy_modules/` | NumPy: array creation and manipulation notebooks |
-| `4_python_pandas_data_analysis/` | Pandas deep-dives: `1_series_df_series/` covers Series in ~16 sequentially numbered notebooks; `2_dataframe/` covers DataFrames |
-| `5_python_visualisation_modules/` | Matplotlib and Seaborn plotting notes |
-| `6_python_exercise_projects/` | Free-form practice notebooks (OOP, OpenML, pandas, functions) |
+| `python_datacamp_tutorial_note/` | DataCamp course notes (chapters 1–12), each subfolder maps to one course |
+| `python_main_language/` | Core Python: introduction → data structures → control flow → functions → OOP → modules → exceptions → file handling |
+| `python_numpy_modules/` | NumPy: array creation and manipulation notebooks |
+| `python_pandas_data_analysis/` | Pandas deep-dives: `1_series_df_series/` covers Series in ~16 sequentially numbered notebooks; `2_dataframe/` covers DataFrames |
+| `python_visualisation_modules/` | Matplotlib and Seaborn plotting notes |
+| `python_exercise_projects/` | Free-form practice notebooks (OOP, OpenML, pandas, functions) |
+| `financial-data-kit-demo/` | Financial data kit demo |
 
 ### Notebook naming conventions
 
