@@ -9,17 +9,20 @@ This is a personal Python learning journey repository — a structured collectio
 ## Common Commands
 
 ```bash
+# Activate the repo's virtual environment (Python 3.14, at repo root)
+source .venv/bin/activate
+
 # Launch Jupyter Notebook server
 jupyter notebook
 
-# Install all dependencies
-pip install pandas numpy matplotlib seaborn jupyter scikit-learn
+# Install all dependencies into .venv
+.venv/bin/pip install pandas numpy matplotlib seaborn jupyter scikit-learn openpyxl
 
 # Run a single notebook non-interactively (useful for testing)
 jupyter nbconvert --to notebook --execute path/to/notebook.ipynb
 ```
 
-The VS Code settings configure conda as the default Python environment manager (`ms-python.python:conda`).
+The repo uses a single virtual environment at `.venv/` (repo root, Python 3.14, git-ignored). VS Code is configured to use it as the default interpreter (`python.defaultInterpreterPath`) with the venv/pip environment managers; notebooks should use the `.venv` kernel.
 
 ## Repository Structure
 
